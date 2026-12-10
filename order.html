@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- TUTORIAL 1: Metadata -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Custom Order | Forged Fuel</title>
+    
+    <!-- TUTORIAL 1: CSS Links -->
+    <link rel="stylesheet" href="css/layout.css">
+    <link rel="stylesheet" href="css/format.css">
+    
+    <!-- TUTORIAL 9: Link external JavaScript file -->
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <div class="site-wrapper">
+    
+        <!-- TUTORIAL 1: Header & Navigation -->
+        <header class="site-header">
+            <h1>Forged Fuel</h1>
+            <p style="text-align:center;">Fuel Your Strength &bull; Master Your Prep</p>
+            
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="recipes.html">Recipes</a></li>
+                    <li><a href="mealprep.html">Meal Prep Tips</a></li>
+                    <li><a href="order.html">Custom Order</a></li>
+                </ul>
+            </nav>
+        </header>
+        
+        <main>
+            <section style="margin-top: 2rem;">
+                <h2>Custom Meal Prep Order</h2>
+                <p class="lead-text">Build your weekly high-protein meal prep box.</p>
+            </section>
+            
+            <!-- TUTORIAL 9: Display containers for current date/time and countdown -->
+            <section class="info-box clock-bar"
+                <p id="currentDateTime"></p>
+                <p id="countdownDisplay"></p>
+            </section>
+            
+    <!-- TUTORIAL 7: Web Form with multiple fieldsets -->
+    <form class="fuel-form" action="#" method="post"
+    
+        <!-- TUTORIAL 7: Fieldset 1 (Athlete Contact & Validation) -->
+        <fieldset>
+            <legend>Athlete Information</legend>
+            
+            <!-- TUTORIAL 7: Text input + Required field + Field length validation -->
+            <label for="athleteName">Full Name:</label>
+            <input type="text" id="athleteName" name="athleteName" minlength="2" maxlength="50" placeholder="Enter your full name" required>
+            
+            <!--TUTORIAL 7: Mobile keyboard input type (email) + Required field -->
+            <label for="athleteEmail">Email Address:</label>
+            <input type="email" id="athleteEmail" name="athleteEmail" placeholder="you@example.com" required>
+            
+            <!-- TUTORIAL 7: Mobile keyboard input type (tel) + Pattern validation -->
+            <label for="athletePhone">Phone Number (###-###-####):</label>
+            <input type="tel" id="athletePhone" name="athletePhone" pattern="^\d{3}-\d{3}-\d{4}$" placeholder="704-555-1234" required>
+            
+            <!-- TUTORIAL 7: Datalist and input using it -->
+            <label for="pickupCity">Pickup / Delivery City:</label>
+            <input type="text" id="pickupCity" name="pickupCity" list="ncCitites" placeholder="Select or type your city">
+            <datalist id="ncCities">
+                <option value="Denver">
+                <option value="Charlotte">
+                <option value="Huntersville">
+                <option value="Mooresville">
+            </datalist>
+        </fieldset>
+        
+
