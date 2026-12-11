@@ -64,7 +64,7 @@
             
             <!-- TUTORIAL 7: Datalist and input using it -->
             <label for="pickupCity">Pickup / Delivery City:</label>
-            <input type="text" id="pickupCity" name="pickupCity" list="ncCitites" placeholder="Select or type your city">
+            <input type="text" id="pickupCity" name="pickupCity" list="ncCities" placeholder="Select or type your city">
             <datalist id="ncCities">
                 <option value="Denver">
                 <option value="Charlotte">
@@ -73,4 +73,74 @@
             </datalist>
         </fieldset>
         
+    <!-- TUTORIAL 7: Fieldset 2 (Meal Prep Customization) -->
+    <fieldset>
+        <legend>Meal Prep Customization</legend>
+        
+        <!-- TUTORIAL 7: Date/time input -->
+        <label for="deliveryTime">Preferred Pickup / Delivery Date &amp; Time:</label>
+        <input type="datetime-local" id="deliveryTime" name="deliveryTime" required>
+        
+        <!-- TUTORIAL 7: Spinner (number input with min, max, step) -->
+        <label for="mealCount">Meals Per Week (5-21):</label>
+        <input type="number" id="mealCount" name="mealCount" min="5" max="21" step="1" value="10">
+        
+        <!-- TUTORIAL 7: Range slider -->
+        <label for="spiceLevel">Seasoning &amp; Spice Level (1 = Mild, 5 = Extra Bold):</label>
+        <input type="range" id="spiceLevel" name="spiceLevel" min="1" max="5" step="1" value="3">
+        
+        <!-- TUTORIAL 7: Selection list -->
+        <label for="proteinSelect">Primary Protein Focus:</label>
+        <select id="proteinSelect" name="proteinSelect">
+            <option value="steak">Marinated Flank Steak</option>
+            <option value="chicken">Honey Garlic Chicken</option>
+            <option value="salmon">Crispy Citrus Salmon</option>
+            <option value="variety">Balanced Variety Pack</option>
+        </select>
+        
+        <!-- TUTORIAL 7: Radio Buttons -->
+        <p><strong>Training Goal:</strong></p>
+        <div class="inline-group">
+            <input type="radio" id="goalHypertrophy" name="trainingGoal" value="hypertrophy" checked>
+            <label for="goalHypertrophy">Hypertrophy / Muscle Gain</label>
+            
+            <input type="radio" id="goalCut" name="trainingGoal" value="cut">
+            <label for="goalCut">Lean Cut</label>
+            
+            <input type="radio" id="goalMaintain" name="trainingGoal" value="maintenance">
+            <label for="goalMaintain">Maintenance</label>
+        </div>
+        
+        <!-- TUTORIAL 7: Checkboxes -->
+        <p><strong>Prep Add-Ons:</strong></p>
+        <div class="inline-group">
+            <input type="checkbox" id="addonMacros" name="addons" value="macroSheet">
+            <label for="addonMacros">Printed Macro Breakdown Card</label>
+            
+            <input type="checkbox" id="addonSms" name="addons" value="smsAlerts">
+            <label for="addonSms">Text Alerts When Batch Is Ready</label>
+        </div>
+        
+        <!-- TUTORIAL7: Text area -->
+        <label for="dietNotes">Allergies or Custom Macro Notes:</label>
+        <textarea id="dietNotes" name="dietnotes" rows="4" cols="40" placeholder="List any food allergies, carb swaps, or macro adjustments..."></textarea>
+    </fieldset>
+    
+        <!-- TUTORIAL 7: Submit and Cancel/Reset buttons -->
+        <div class="form-buttons">
+            <button type="submit">Submit Order</button>
+            <button type="reset">Cancel / Reset</button>
+        </div>
+        
+        
+    </form>
+</main>
 
+<!-- Tutorial 1: Character references in footer -->
+<footer>
+    <p>&copy; 2026 Forged Fuel &amp; Nutrition. All rights reserved. &trade;</p>
+</footer>
+
+</div>
+</body>
+</html>
