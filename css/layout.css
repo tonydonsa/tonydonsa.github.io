@@ -1,0 +1,222 @@
+/*  ========================================================
+    FORGED FUEL - LAYOUT STYLESHEET (layout.css)
+    Requirements: Tuturial 3 (Page Layouts) & Tutorial 5 (Mobile)
+    ======================================================== */
+    
+*   {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+.site-wrapper {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 1rem;
+}
+
+header.site-header {
+    padding: 2rem 0 1rem 0;
+    border-bottom: 1px solid #2a2a2a;
+}
+
+/* TUTORIAL 5: Flexbox layout for navigation */
+.main-nav ul {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+    list-style: none;
+    margin-top: 1rem;
+}
+
+/* TUTORIAL 3: Experiment with relative and absolute positioning */
+.hero-banner {
+    position: relative;
+    width: 100%;
+    height: 250px;
+    background-color: #1f1f1f;
+    margin: 1.5rem 0;
+    border-radius: 8px;
+    border: 1px solid #cd7f32; /* Bronze boarder outline*/
+    overflow: hidden;
+}
+
+.hero-overlay {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    background: rgba(18, 18, 18, 0.85);
+    padding: 1.5rem 2.5rem;
+    border: 1px solid #cd7f32;
+    boarder-radius: 6px;
+    width: 80%;
+    max-width: 600px;
+    box-shadow: 0 4px 15px rdba(0, 0, 0, 0.6);
+}
+
+/* TUTORIAL 3: Create floated layout & block elements */
+.content-columns {
+    margin: 2rem 0;
+}
+
+.sidebar-floated {
+    float: right;
+    width: 32%;
+    margin-left: 2rem;
+    background-color: #1a1a1a;
+    border: 1px solid #cd7f32;
+    padding: 1rem;
+    border-radius: 6px;
+}
+
+.clear-fix::after {
+    content: "";
+    display: block;
+    clear: both; /* Clear float */
+}
+
+/* TUTORIAL 3: Handle overflow */
+.macro-overflow-box {
+    max-height: 140px;
+    overflow: auto; /* Handles overflowing list */
+    border: 1px solid #333;
+    padding: 0.75rem;
+    background: #171717;
+    margin-top: 1rem;
+}
+
+/* TUTORIAL 3: Create a CSS Grid layout */
+.card-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
+    margin: 2rem 0;
+    }
+    
+/* Recipe card layout & bottom alignment */
+.recipe-card {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+}
+
+.recipe-card img{
+    width: 100%;
+    max-height: 200px;      
+    object-fit: cover;
+    margin-top: auto;       /* Pushes images to the bottom of the card */
+    padding-top: 1rem;      
+}
+
+/* Footer layout */
+footer {
+    margin-top: 3rem;
+    padding: 2rem 0;
+    border-top: 1px solid #2a2a2a;
+    text-align: center;
+}
+
+
+/* Side-by-side images */
+.meal-image-row {
+    display: flex;
+    gap: 1.5rem;
+    margin-top: 1.5rem;
+}
+
+.meal-image-row img {
+    width: 45%              /* Limits how wide each image gets */
+    max-width: 250px;       /* Caps maximum width so it stays compact */
+    height: 180px;          /* Lowers the height from 220px to a neat 180px */
+    object-fit: cover;      /* Keeps the food from looking stretched */
+}
+
+/* TUTORIAL 5: Responsive design to different screen widths using @media */
+
+@media screen and (max-width: 768px) {
+
+    .meal-image-row {
+        flex-direction: column;
+    }
+    
+    .meal-image-row img {
+        width: 100%;
+    }
+    
+    .main-nav ul {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .sidebar-floated {
+        float: none;
+        width: 100%;
+        margin-left: 0;
+        margin-top: 1.5rem;
+    }
+
+    .card-grid {
+        grid-template-columns: 1fr; /* 1-column layout on mobile */
+    }
+
+    .hero-banner {
+        height: 180px;
+    }
+
+}
+
+/* TUTORIAL 7: Form and fieldset layout */
+
+form.fuel-form {
+    max-width: 750px;
+    margin: 2rem auto;
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+fieldset {
+    padding: 1.5rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.85rem;
+}
+
+.inline-group {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    align-items: center;
+}
+
+/* TUTORIAL 7: Textarea and input layout */
+textarea {
+    width: 100%;
+    min-height: 110px;
+    padding: vertical;
+    resize: vertical;
+}
+
+input[type="text"], input[type="email"], input[type="tel"],
+input[type="datetime-local"], input[type="number"], input[type="range"], select {
+    width: 100%;
+    padding: 0.65rem;
+}
+
+.form-buttons {
+    display: flex;
+    gap: 1rem;
+}
+
+button[type="submit"], button[type="reset"] {
+    padding: 0.75rem 1.5rem;
+}
+
+/* TUTORIAL 9:  Clock and countdown layout */
+.clock-bar {
+    margin: 1.5rem 0;
+    padding: 1rem;
+    text-align: center;
+}
